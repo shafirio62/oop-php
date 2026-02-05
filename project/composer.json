@@ -1,0 +1,11 @@
+{
+    "name": "marcel/project",
+    "autoload": {
+        "psr-4": {
+            "Project7\\": "src/"
+        }
+    },
+    "require": {
+        "smarty/smarty": "^5.4"
+    }
+}
